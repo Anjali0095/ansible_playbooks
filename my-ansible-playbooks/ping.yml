@@ -1,0 +1,7 @@
+
+- name: Test connection to hosts
+  hosts: all
+  tasks:
+    - name: Ping the hosts
+      ansible.builtin.ping:
+
